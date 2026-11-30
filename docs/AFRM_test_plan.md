@@ -49,14 +49,18 @@ For Calculate(), untimed JIT warm-up passes are run first. 1000 runs are then ex
 ## Cases
 Use the flight inputs in `docs/expected_values.xlsx` for A to E
 
-| Case             | Check                                 | Expected result           | Predicted Outcome |
-| ---------------- | ------------------------------------- | ------------------------- | ----------------- |
-| A: S-020         | Minimum spare applies                 | 616.25NM                  | Pass              |
-| B: S-005         | The 5% spare grows with distance      | 964.68 NM                 | Range too high    |
-| C: Rule change   | Spare switches from minimum to 5%     | 750 NM                    | Range too high    |
-| D: Low fuel      | Only 1100 kg loaded                   | 0NM and INSUFFICIENT_FUEL | Pass              |
-| E: Switch point  | Both spare rules give the same amount | 625 NM                    | Pass              |
-| F: Longer flight | Use E at 600, 625 and 650NM           | Required fuel never falls | Pass              |
+| Case                 | Check                                                                                           | Expected result                                                                                        | Predicted Outcome |
+| -------------------- | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ | ----------------- |
+| A: S-020             | Minimum spare applies                                                                           | 616.25NM                                                                                               | Pass              |
+| B: S-005             | The 5% spare grows with distance                                                                | 964.68 NM                                                                                              | Range too high    |
+| C: Rule change       | Spare switches from minimum to 5%                                                               | 750 NM                                                                                                 | Range too high    |
+| D: Low fuel          | Only 1100 kg loaded                                                                             | 0NM and INSUFFICIENT_FUEL                                                                              | Pass              |
+| E: Switch point      | Both spare rules give the same amount                                                           | 625 NM                                                                                                 | Pass              |
+| F: Longer flight     | Use E at 600, 625 and 650NM                                                                     | Required fuel never falls                                                                              | Pass              |
+| G: OK range          | Add 500 kg to A, B, C and E, giving loads of 6110, 7800, 5700 and 5000kg. Plan at each OK range | OK ranges within 0.01NM of 616.25, 964.68, 750 and 625NM. Fuel left at least 500kg - 1mg and status OK | Pass after CR-01  |
+| H: OK range limit    | Run D with 1600kg and compare both ranges for D and all four G cases                            | D returns 0NM OK range. OK range never exceeds estimated range                                         | Pass after CR-01  |
+| I: Invalid fuel rule | Give the search a rule where required fuel drops as distance increases                          | The search reports an error                                                                            | Pass after CR-01  |
+| J: Maximum range     | Plan B at its estimated range, then 0.01NM further.                                             | Fuel left at least -1mg at the returned range and less than -1mg at the longer distance.               | Pass after CR-01  |
 
 The original 35 tests passed in Debug and Release.
 ## Acceptance criteria
