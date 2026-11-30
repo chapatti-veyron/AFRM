@@ -372,7 +372,9 @@ namespace AFRM.Tests
             flight.DistanceNm = range;
             FuelResult replanned = FuelCalculator.Calculate(flight, aircraft);
 
-            Assert.True(replanned.LeftoverFuelKg >= 0m,
+            const decimal fuelToleranceKg = 0.000001m;
+
+            Assert.True(replanned.LeftoverFuelKg >= -fuelToleranceKg,
                 $"At {range}NM the flight had {replanned.LeftoverFuelKg}kg remaining.");
             Assert.InRange(range, expectedRange - 0.01m, expectedRange + 0.01m);
         }

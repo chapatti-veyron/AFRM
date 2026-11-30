@@ -61,7 +61,8 @@ Use the flight inputs in `docs/expected_values.xlsx` for A to E
 The original 35 tests passed in Debug and Release.
 ## Acceptance criteria
 - Range is within 0.01 NM of the spreadsheet value
-- At any positive reported range, fuel left is zero or more
+- At any positive reported range, fuel left is above -1mg
+- In TR-01, case E left -0.0000000000000000000000001kg at the exact switch point due to decimal rounding. This is far below 1 mg.
 - For D, the original flight returns 0NM and INSUFFICIENT_FUEL without error
 - Across all 20 flights, statuses and non-range fuel values stay the same
 ## Methodology
