@@ -282,6 +282,100 @@ namespace AFRM.Tests
             Assert.Equal(first.Status, second.Status);
         }
 
+        [Fact]
+        public void FR03_A_Minimum()
+        {
+            Flight flight = CreateRangeFlight(5610);
+            flight.Id = "S-020";
+            flight.GroundTimeMins = 25;
+            flight.BackupDistanceNm = 170;
+
+            CheckRange(flight, 616.25m);
+        }
+
+        [Fact]
+        public void FR03_B_Percentage()
+        {
+            Flight flight = CreateRangeFlight(7300);
+            flight.Id = "S-005";
+            flight.DistanceNm = 760;
+            flight.WindKt = -20;
+            flight.GroundTimeMins = 20;
+            flight.BackupDistanceNm = 80;
+
+            CheckRange(flight, 964.68m);
+        }
+
+        [Fact]
+        public void FR03_C_Crossing()
+        {
+            Flight flight = CreateRangeFlight(5200);
+            CheckRange(flight, 750m);
+        }
+
+        [Fact]
+        public void FR03_D_LowFuel()
+        {
+            Flight flight = CreateRangeFlight(1100);
+            FuelResult result = FuelCalculator.Calculate(flight, CreateAircraft());
+
+            Assert.Equal(0m, result.EstimatedRangeNm);
+            Assert.Equal(FuelStatus.INSUFFICIENT_FUEL, result.Status);
+        }
+
+        [Fact]
+        public void FR03_E_Boundary()
+        {
+            Flight flight = CreateRangeFlight(4500);
+            CheckRange(flight, 625m);
+        }
+
+        [Fact]
+        public void FR03_F_RequiredFuel()
+        {
+            AircraftConfig aircraft = CreateAircraft();
+            Flight flight = CreateRangeFlight(4500);
+
+            flight.DistanceNm = 600;
+            decimal fuelAt600 = FuelCalculator.Calculate(flight, aircraft).RequiredFuelKg;
+            flight.DistanceNm = 625;
+            decimal fuelAt625 = FuelCalculator.Calculate(flight, aircraft).RequiredFuelKg;
+            flight.DistanceNm = 650;
+            decimal fuelAt650 = FuelCalculator.Calculate(flight, aircraft).RequiredFuelKg;
+
+            Assert.True(fuelAt625 >= fuelAt600,
+                $"Required fuel dropped from {fuelAt600}kg at 600NM to {fuelAt625}kg at 625NM.");
+            Assert.True(fuelAt650 >= fuelAt625,
+                $"Required fuel dropped from {fuelAt625}kg at 625NM to {fuelAt650}kg at 650NM.");
+        }
+
+        private static Flight CreateRangeFlight(decimal fuelLoadedKg)
+        {
+            return new Flight
+            {
+                Id = "RANGE",
+                DistanceNm = 450,
+                WindKt = 0,
+                GroundTimeMins = 0,
+                BackupDistanceNm = 0,
+                ExtraFuelKg = 0,
+                FuelLoadedKg = fuelLoadedKg
+            };
+        }
+
+        private static void CheckRange(Flight flight, decimal expectedRange)
+        {
+            AircraftConfig aircraft = CreateAircraft();
+            FuelResult planned = FuelCalculator.Calculate(flight, aircraft);
+            decimal range = planned.EstimatedRangeNm;
+
+            flight.DistanceNm = range;
+            FuelResult replanned = FuelCalculator.Calculate(flight, aircraft);
+
+            Assert.True(replanned.LeftoverFuelKg >= 0m,
+                $"At {range}NM the flight had {replanned.LeftoverFuelKg}kg remaining.");
+            Assert.InRange(range, expectedRange - 0.01m, expectedRange + 0.01m);
+        }
         private static AircraftConfig CreateAircraft()
         {
             return new AircraftConfig
