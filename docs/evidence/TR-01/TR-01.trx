@@ -1,0 +1,342 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="7c650aa4-3a43-4af5-a397-75f84677d10d" name="myans@MDP5470 2026-11-30 21:02:18" runUser="MDP5470\myans" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-11-30T21:02:18.2664612+00:00" queuing="2026-11-30T21:02:18.2664614+00:00" start="2026-11-30T21:02:16.4047628+00:00" finish="2026-11-30T21:02:18.4127558+00:00" />
+  <TestSettings name="default" id="f1d5bc5a-1cc1-452f-9c37-6030a3c36492">
+    <Deployment runDeploymentRoot="myans_MDP5470_2026-11-30_21_02_18" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="767422d6-2581-4be6-bd62-ee1790256024" testId="a42afe95-583e-e45d-3c33-5f1724af7a54" testName="AFRM.Tests.FuelCalculatorTests.FR03_E_Boundary" computerName="MDP5470" duration="00:00:00.0001341" startTime="2026-11-30T21:02:18.2629561+00:00" endTime="2026-11-30T21:02:18.2629905+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="767422d6-2581-4be6-bd62-ee1790256024">
+      <Output>
+        <ErrorInfo>
+          <Message>At 625.00000000000000000000000000NM the flight had -0.0000000000000000000000001kg remaining.</Message>
+          <StackTrace>   at AFRM.Tests.FuelCalculatorTests.CheckRange(Flight flight, Decimal expectedRange) in C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\FuelCalculatorTests.cs:line 375&#xD;
+   at AFRM.Tests.FuelCalculatorTests.FR03_E_Boundary() in C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\FuelCalculatorTests.cs:line 330&#xD;
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="88406c4e-8572-48ef-8b21-3ad11b74a38c" testId="497bc2b0-b115-3583-132a-6da9f639ca5f" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidFlight(invalidCase: &quot;negative extra fuel&quot;)" computerName="MDP5470" duration="00:00:00.0000145" startTime="2026-11-30T21:02:18.2145037+00:00" endTime="2026-11-30T21:02:18.2145417+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="88406c4e-8572-48ef-8b21-3ad11b74a38c" />
+    <UnitTestResult executionId="7f70a4bb-5e62-478f-a0af-8801e0bfbeff" testId="07eff456-4fc7-0502-51a2-d37dee9cd66b" testName="AFRM.Tests.FuelCalculatorTests.FR04_StatusBoundaries(fuel: 6769, expected: INSUFFICIENT_FUEL)" computerName="MDP5470" duration="00:00:00.0000174" startTime="2026-11-30T21:02:18.2600059+00:00" endTime="2026-11-30T21:02:18.2600365+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7f70a4bb-5e62-478f-a0af-8801e0bfbeff" />
+    <UnitTestResult executionId="a19d768d-b5e9-45f0-9504-7de4a445ff03" testId="9a61fd61-a7e6-30df-713e-e2dd08173a87" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;negative ground fuel&quot;)" computerName="MDP5470" duration="00:00:00.0001648" startTime="2026-11-30T21:02:18.2517401+00:00" endTime="2026-11-30T21:02:18.2517787+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a19d768d-b5e9-45f0-9504-7de4a445ff03" />
+    <UnitTestResult executionId="039b8561-9775-4258-9b42-ab02ed72cf8b" testId="c82b7dd9-6e8b-c081-4339-253d2ddec047" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;negative minimum minutes&quot;)" computerName="MDP5470" duration="00:00:00.0000056" startTime="2026-11-30T21:02:18.2561305+00:00" endTime="2026-11-30T21:02:18.2561596+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="039b8561-9775-4258-9b42-ab02ed72cf8b" />
+    <UnitTestResult executionId="be16c7b6-3a61-440e-8970-dd2fc8608b7a" testId="2f7e78d8-068c-add8-d7f3-6bf6eef96322" testName="AFRM.Tests.FuelCalculatorTests.FR03_RangeNeverNegative" computerName="MDP5470" duration="00:00:00.0001038" startTime="2026-11-30T21:02:18.2662452+00:00" endTime="2026-11-30T21:02:18.2662733+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="be16c7b6-3a61-440e-8970-dd2fc8608b7a" />
+    <UnitTestResult executionId="42de340f-3549-456d-b2ec-650bc98fc589" testId="642b67dc-c42f-e705-8637-d207bff096d3" testName="AFRM.Tests.FuelCalculatorTests.FR03_UsesConfiguredSpareMinimum" computerName="MDP5470" duration="00:00:00.0104179" startTime="2026-11-30T21:02:18.1926833+00:00" endTime="2026-11-30T21:02:18.1952448+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="42de340f-3549-456d-b2ec-650bc98fc589" />
+    <UnitTestResult executionId="3e82c08e-33e7-4f3f-8d23-bc1179788108" testId="84de3367-7776-81d4-2473-0ece4b4a5a88" testName="AFRM.Tests.FuelCalculatorTests.FR04_BufferUsesWaitingFuel(waitingFuel: 2000, fuel: 7270, expected: OK)" computerName="MDP5470" duration="00:00:00.0002518" startTime="2026-11-30T21:02:18.2648406+00:00" endTime="2026-11-30T21:02:18.2649223+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3e82c08e-33e7-4f3f-8d23-bc1179788108" />
+    <UnitTestResult executionId="ffa96f00-a2c7-4e89-8183-54cce445caf8" testId="51e25ad9-212f-8a28-237e-55b91b2c674e" testName="AFRM.Tests.FuelCalculatorTests.FR03_A_Minimum" computerName="MDP5470" duration="00:00:00.0007808" startTime="2026-11-30T21:02:18.2569115+00:00" endTime="2026-11-30T21:02:18.2569413+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ffa96f00-a2c7-4e89-8183-54cce445caf8" />
+    <UnitTestResult executionId="387ef720-146e-47d5-bafe-137d209aff60" testId="9eeb4f54-da94-11cc-5972-c6879bd58ffd" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidFlight(invalidCase: &quot;blank ID&quot;)" computerName="MDP5470" duration="00:00:00.0000122" startTime="2026-11-30T21:02:18.2157984+00:00" endTime="2026-11-30T21:02:18.2158401+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="387ef720-146e-47d5-bafe-137d209aff60" />
+    <UnitTestResult executionId="57a65c67-0251-43f6-85c5-e0dd118d9daa" testId="be93a6ce-82c8-871a-929c-e583f70ac68a" testName="AFRM.Tests.FuelCalculatorTests.FR04_BufferUsesWaitingFuel(waitingFuel: 2400, fuel: 7470, expected: MARGINAL)" computerName="MDP5470" duration="00:00:00.0001345" startTime="2026-11-30T21:02:18.2644464+00:00" endTime="2026-11-30T21:02:18.2644851+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="57a65c67-0251-43f6-85c5-e0dd118d9daa" />
+    <UnitTestResult executionId="5928a1b6-7fdb-42fc-89cc-d4be02ad90dc" testId="415e6a91-f301-d609-adde-9ed93a6b8154" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidFlight(invalidCase: &quot;zero ground speed&quot;)" computerName="MDP5470" duration="00:00:00.0001677" startTime="2026-11-30T21:02:18.2139578+00:00" endTime="2026-11-30T21:02:18.2140014+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5928a1b6-7fdb-42fc-89cc-d4be02ad90dc" />
+    <UnitTestResult executionId="228a9875-3831-4943-a4db-a8206368e4b4" testId="ed26b394-2796-9abd-63bc-4297ce7171cf" testName="AFRM.Tests.FuelCalculatorTests.FR04_StatusBoundaries(fuel: 7270, expected: OK)" computerName="MDP5470" duration="00:00:00.0001312" startTime="2026-11-30T21:02:18.2592431+00:00" endTime="2026-11-30T21:02:18.2592810+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="228a9875-3831-4943-a4db-a8206368e4b4" />
+    <UnitTestResult executionId="171b242e-f52e-4017-ae81-76f6d6d6e5e3" testId="8a3c4cc5-d77c-1591-cdf8-df2d0638ff5e" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;zero fuel per hour&quot;)" computerName="MDP5470" duration="00:00:00.0000070" startTime="2026-11-30T21:02:18.2525060+00:00" endTime="2026-11-30T21:02:18.2525404+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="171b242e-f52e-4017-ae81-76f6d6d6e5e3" />
+    <UnitTestResult executionId="aad0f364-1b8a-4a59-9e5f-4c1a71731203" testId="3ab629f3-c07a-0a69-4915-d179a84968dd" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidFlight(invalidCase: &quot;negative ground time&quot;)" computerName="MDP5470" duration="00:00:00.0000122" startTime="2026-11-30T21:02:18.2149471+00:00" endTime="2026-11-30T21:02:18.2149900+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="aad0f364-1b8a-4a59-9e5f-4c1a71731203" />
+    <UnitTestResult executionId="e3145392-639c-4557-9621-20cc4311bba0" testId="b5effc60-cd26-9ec7-a76a-0c94a59e39e6" testName="AFRM.Tests.FuelCalculatorTests.FR03_BackupUsesMainLegGroundSpeed" computerName="MDP5470" duration="00:00:00.0001242" startTime="2026-11-30T21:02:18.2613749+00:00" endTime="2026-11-30T21:02:18.2614257+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e3145392-639c-4557-9621-20cc4311bba0" />
+    <UnitTestResult executionId="99780f78-d5ab-4cad-b1e3-a6624a2d6aea" testId="d4c146f6-96fe-a745-d8ac-8bb3e0ba9acc" testName="AFRM.Tests.FuelCalculatorTests.FR03_WorkedExampleComponents" computerName="MDP5470" duration="00:00:00.0002309" startTime="2026-11-30T21:02:18.2658815+00:00" endTime="2026-11-30T21:02:18.2659111+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="99780f78-d5ab-4cad-b1e3-a6624a2d6aea" />
+    <UnitTestResult executionId="413e2fdd-d24d-46f6-8aa3-c3fac7a07830" testId="52b587de-3817-dbb4-deb9-742144ffaddc" testName="AFRM.Tests.FuelCalculatorTests.NFR01_SameInputSameResult" computerName="MDP5470" duration="00:00:00.0023319" startTime="2026-11-30T21:02:18.2389017+00:00" endTime="2026-11-30T21:02:18.2389409+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="413e2fdd-d24d-46f6-8aa3-c3fac7a07830" />
+    <UnitTestResult executionId="29a6bcdf-4b81-480e-a231-409c906620b0" testId="42c8db03-8866-f77f-454c-f4e73ae9d787" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;zero capacity&quot;)" computerName="MDP5470" duration="00:00:00.0000156" startTime="2026-11-30T21:02:18.2520919+00:00" endTime="2026-11-30T21:02:18.2521247+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="29a6bcdf-4b81-480e-a231-409c906620b0" />
+    <UnitTestResult executionId="2d7b0ce0-31f7-452a-af00-d76802aa147b" testId="baef3010-7281-14e5-619d-2b5318a7e93c" testName="AFRM.Tests.FuelCalculatorTests.FR04_UsesConfiguredBufferMinutes" computerName="MDP5470" duration="00:00:00.0001715" startTime="2026-11-30T21:02:18.2448486+00:00" endTime="2026-11-30T21:02:18.2448928+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2d7b0ce0-31f7-452a-af00-d76802aa147b" />
+    <UnitTestResult executionId="84af5efa-61b8-41d3-a218-dc460ef98219" testId="9a00e82f-00fc-b38a-442c-ebd2c80fc8e1" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidFlight(invalidCase: &quot;over capacity&quot;)" computerName="MDP5470" duration="00:00:00.0007059" startTime="2026-11-30T21:02:18.2126256+00:00" endTime="2026-11-30T21:02:18.2127179+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="84af5efa-61b8-41d3-a218-dc460ef98219" />
+    <UnitTestResult executionId="45aa5de8-3ad6-4b64-ba11-18750145ffc1" testId="c2670bf2-0e12-5d52-99db-7cec50678e83" testName="AFRM.Tests.FuelCalculatorTests.FR03_B_Percentage" computerName="MDP5470" duration="00:00:00.0016504" startTime="2026-11-30T21:02:18.2452458+00:00" endTime="2026-11-30T21:02:18.2458847+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="45aa5de8-3ad6-4b64-ba11-18750145ffc1">
+      <Output>
+        <ErrorInfo>
+          <Message>At 974.9166666666666666666666667NM the flight had -59.9767441860465116279069768kg remaining.</Message>
+          <StackTrace>   at AFRM.Tests.FuelCalculatorTests.CheckRange(Flight flight, Decimal expectedRange) in C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\FuelCalculatorTests.cs:line 375&#xD;
+   at AFRM.Tests.FuelCalculatorTests.FR03_B_Percentage() in C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\FuelCalculatorTests.cs:line 306&#xD;
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="c1fe1eb8-b661-4915-882a-794bdb5cd81e" testId="0031c8b2-49f3-f9a7-2830-ac7e11a01420" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidFlight(invalidCase: &quot;negative ground speed&quot;)" computerName="MDP5470" duration="00:00:00.0000070" startTime="2026-11-30T21:02:18.2162021+00:00" endTime="2026-11-30T21:02:18.2162441+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c1fe1eb8-b661-4915-882a-794bdb5cd81e" />
+    <UnitTestResult executionId="eb27b0aa-6653-424d-8083-4c8b347bc2b2" testId="57f45388-e467-8216-4200-ed906bfdf474" testName="AFRM.Tests.FuelCalculatorTests.FR04_StatusBoundaries(fuel: 6770, expected: MARGINAL)" computerName="MDP5470" duration="00:00:00.0000081" startTime="2026-11-30T21:02:18.2604308+00:00" endTime="2026-11-30T21:02:18.2604664+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="eb27b0aa-6653-424d-8083-4c8b347bc2b2" />
+    <UnitTestResult executionId="5046c994-482d-442b-a868-6ac1eb74a20a" testId="c853fd8a-b760-5481-3530-471db1c47cc4" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidFlight(invalidCase: &quot;negative fuel&quot;)" computerName="MDP5470" duration="00:00:00.0000108" startTime="2026-11-30T21:02:18.2166895+00:00" endTime="2026-11-30T21:02:18.2167303+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5046c994-482d-442b-a868-6ac1eb74a20a" />
+    <UnitTestResult executionId="bbb6454b-24f9-4da8-9326-06e895fe1e49" testId="dee765b3-e44e-56bb-f83a-697fe7417f1c" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;zero reserve&quot;)" computerName="MDP5470" duration="00:00:00.0000111" startTime="2026-11-30T21:02:18.2557984+00:00" endTime="2026-11-30T21:02:18.2558283+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="bbb6454b-24f9-4da8-9326-06e895fe1e49" />
+    <UnitTestResult executionId="0d37afd0-fd39-41e1-ba74-2bbd3c17b268" testId="7f821773-933f-1037-071b-e3b21fc1e77c" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;zero speed&quot;)" computerName="MDP5470" duration="00:00:00.0003886" startTime="2026-11-30T21:02:18.2513637+00:00" endTime="2026-11-30T21:02:18.2514037+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0d37afd0-fd39-41e1-ba74-2bbd3c17b268" />
+    <UnitTestResult executionId="b64480b3-f0c0-468c-a7f0-4239ffc73b10" testId="2fc58c11-8cab-54d9-e49b-0790dc953ed8" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsNullInputs" computerName="MDP5470" duration="00:00:00.0003050" startTime="2026-11-30T21:02:18.2618762+00:00" endTime="2026-11-30T21:02:18.2619114+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b64480b3-f0c0-468c-a7f0-4239ffc73b10" />
+    <UnitTestResult executionId="1689d2d0-6ee8-43a1-96ca-a3644d217344" testId="d27fd285-e135-0189-b5f7-68c377a3e8d1" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;percentage above 100&quot;)" computerName="MDP5470" duration="00:00:00.0000093" startTime="2026-11-30T21:02:18.2543820+00:00" endTime="2026-11-30T21:02:18.2544267+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1689d2d0-6ee8-43a1-96ca-a3644d217344" />
+    <UnitTestResult executionId="0a2f469e-3467-4a62-8c16-f4bae9a7e132" testId="8bfde3a9-832b-949d-cac8-38e3be98b520" testName="AFRM.Tests.FuelCalculatorTests.FR03_HeadwindIncreasesTripFuel" computerName="MDP5470" duration="00:00:00.0002020" startTime="2026-11-30T21:02:18.2384395+00:00" endTime="2026-11-30T21:02:18.2384823+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0a2f469e-3467-4a62-8c16-f4bae9a7e132" />
+    <UnitTestResult executionId="0fdcc55a-6515-4586-9c8c-3684062c675d" testId="b56a2732-3864-de5b-9f06-129a15845527" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;missing ground fuel&quot;)" computerName="MDP5470" duration="00:00:00.0000094" startTime="2026-11-30T21:02:18.2551314+00:00" endTime="2026-11-30T21:02:18.2551622+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="0fdcc55a-6515-4586-9c8c-3684062c675d" />
+    <UnitTestResult executionId="b63d6be5-fe3d-4adc-8104-90f7f44ea279" testId="9d8a1ece-b5bc-77b8-021f-270f66bc1458" testName="AFRM.Tests.FuelCalculatorTests.FR03_D_LowFuel" computerName="MDP5470" duration="00:00:00.0001246" startTime="2026-11-30T21:02:18.2624111+00:00" endTime="2026-11-30T21:02:18.2624521+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b63d6be5-fe3d-4adc-8104-90f7f44ea279" />
+    <UnitTestResult executionId="8af14518-bfda-44e5-88dc-6d18611e8ddc" testId="8c22f84f-2e18-e464-8cb6-93d414975826" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;zero buffer&quot;)" computerName="MDP5470" duration="00:00:00.0000056" startTime="2026-11-30T21:02:18.2547872+00:00" endTime="2026-11-30T21:02:18.2548228+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8af14518-bfda-44e5-88dc-6d18611e8ddc" />
+    <UnitTestResult executionId="381e0497-bc61-4e8f-b66e-3b7379b453b4" testId="2c778647-5ac0-100d-679c-1ac1c91b7157" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidFlight(invalidCase: &quot;zero distance&quot;)" computerName="MDP5470" duration="00:00:00.0000068" startTime="2026-11-30T21:02:18.2153838+00:00" endTime="2026-11-30T21:02:18.2154207+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="381e0497-bc61-4e8f-b66e-3b7379b453b4" />
+    <UnitTestResult executionId="49d1ac86-d7ec-4078-8e0c-8f05576f50c6" testId="476433bf-94af-67c6-72ac-82e136308dec" testName="AFRM.Tests.FuelCalculatorTests.FR03_C_Crossing" computerName="MDP5470" duration="00:00:00.0001722" startTime="2026-11-30T21:02:18.2584672+00:00" endTime="2026-11-30T21:02:18.2585319+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="49d1ac86-d7ec-4078-8e0c-8f05576f50c6">
+      <Output>
+        <ErrorInfo>
+          <Message>At 756.24999999999999999999999998NM the flight had -34.9999999999999999999999999kg remaining.</Message>
+          <StackTrace>   at AFRM.Tests.FuelCalculatorTests.CheckRange(Flight flight, Decimal expectedRange) in C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\FuelCalculatorTests.cs:line 375&#xD;
+   at AFRM.Tests.FuelCalculatorTests.FR03_C_Crossing() in C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\FuelCalculatorTests.cs:line 313&#xD;
+   at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="6d291d95-1d29-4711-bd09-767ba6e61b0a" testId="e5425815-d023-ec16-4ecf-d98045168e2a" testName="AFRM.Tests.FuelCalculatorTests.FR03_ShortFlightUsesSpareMinimum" computerName="MDP5470" duration="00:00:00.0001730" startTime="2026-11-30T21:02:18.2654652+00:00" endTime="2026-11-30T21:02:18.2655009+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6d291d95-1d29-4711-bd09-767ba6e61b0a" />
+    <UnitTestResult executionId="c6d9dba4-7c12-450f-8532-eb53dbe8d9ba" testId="efb37c61-cc76-15f9-3a7b-4bc936cd8681" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidFlight(invalidCase: &quot;negative backup distance&quot;)" computerName="MDP5470" duration="00:00:00.0000060" startTime="2026-11-30T21:02:18.2377988+00:00" endTime="2026-11-30T21:02:18.2378582+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c6d9dba4-7c12-450f-8532-eb53dbe8d9ba" />
+    <UnitTestResult executionId="5e168a09-5f14-4928-97e3-e878107250e8" testId="79aeb89f-ff9a-aa6d-7aa1-fe9ebe21fd18" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;zero waiting fuel&quot;)" computerName="MDP5470" duration="00:00:00.0000053" startTime="2026-11-30T21:02:18.2554651+00:00" endTime="2026-11-30T21:02:18.2554956+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5e168a09-5f14-4928-97e3-e878107250e8" />
+    <UnitTestResult executionId="81db1049-91be-446a-b7e0-77cc087ef937" testId="4d6a538f-8677-139a-16ac-ffc0472f95a3" testName="AFRM.Tests.FuelCalculatorTests.FR04_StatusBoundaries(fuel: 7269, expected: MARGINAL)" computerName="MDP5470" duration="00:00:00.0002289" startTime="2026-11-30T21:02:18.2596508+00:00" endTime="2026-11-30T21:02:18.2596833+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="81db1049-91be-446a-b7e0-77cc087ef937" />
+    <UnitTestResult executionId="a938fbe1-dc0f-4cd1-8f69-f17fc24f27a5" testId="eff360d2-b7fb-50ca-6234-1d3e1726d825" testName="AFRM.Tests.FuelCalculatorTests.FR03_F_RequiredFuel" computerName="MDP5470" duration="00:00:00.0002513" startTime="2026-11-30T21:02:18.2574514+00:00" endTime="2026-11-30T21:02:18.2574882+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a938fbe1-dc0f-4cd1-8f69-f17fc24f27a5" />
+    <UnitTestResult executionId="8ed6db6a-c6a0-4ced-9270-8776e8083357" testId="02fcd539-9aa2-10a6-b6f7-3f1a250f13af" testName="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;negative percentage&quot;)" computerName="MDP5470" duration="00:00:00.0000056" startTime="2026-11-30T21:02:18.2565343+00:00" endTime="2026-11-30T21:02:18.2565670+00:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="8ed6db6a-c6a0-4ced-9270-8776e8083357" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR03_C_Crossing" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="476433bf-94af-67c6-72ac-82e136308dec">
+      <Execution id="49d1ac86-d7ec-4078-8e0c-8f05576f50c6" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR03_C_Crossing" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;negative minimum minutes&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="c82b7dd9-6e8b-c081-4339-253d2ddec047">
+      <Execution id="039b8561-9775-4258-9b42-ab02ed72cf8b" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidAircraft" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;zero fuel per hour&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="8a3c4cc5-d77c-1591-cdf8-df2d0638ff5e">
+      <Execution id="171b242e-f52e-4017-ae81-76f6d6d6e5e3" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidAircraft" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR04_StatusBoundaries(fuel: 7270, expected: OK)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="ed26b394-2796-9abd-63bc-4297ce7171cf">
+      <Execution id="228a9875-3831-4943-a4db-a8206368e4b4" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR04_StatusBoundaries" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR04_StatusBoundaries(fuel: 6769, expected: INSUFFICIENT_FUEL)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="07eff456-4fc7-0502-51a2-d37dee9cd66b">
+      <Execution id="7f70a4bb-5e62-478f-a0af-8801e0bfbeff" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR04_StatusBoundaries" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR03_BackupUsesMainLegGroundSpeed" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="b5effc60-cd26-9ec7-a76a-0c94a59e39e6">
+      <Execution id="e3145392-639c-4557-9621-20cc4311bba0" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR03_BackupUsesMainLegGroundSpeed" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;missing ground fuel&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="b56a2732-3864-de5b-9f06-129a15845527">
+      <Execution id="0fdcc55a-6515-4586-9c8c-3684062c675d" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidAircraft" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidFlight(invalidCase: &quot;negative backup distance&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="efb37c61-cc76-15f9-3a7b-4bc936cd8681">
+      <Execution id="c6d9dba4-7c12-450f-8532-eb53dbe8d9ba" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidFlight" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidFlight(invalidCase: &quot;blank ID&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="9eeb4f54-da94-11cc-5972-c6879bd58ffd">
+      <Execution id="387ef720-146e-47d5-bafe-137d209aff60" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidFlight" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidFlight(invalidCase: &quot;negative extra fuel&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="497bc2b0-b115-3583-132a-6da9f639ca5f">
+      <Execution id="88406c4e-8572-48ef-8b21-3ad11b74a38c" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidFlight" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR04_BufferUsesWaitingFuel(waitingFuel: 2400, fuel: 7470, expected: MARGINAL)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="be93a6ce-82c8-871a-929c-e583f70ac68a">
+      <Execution id="57a65c67-0251-43f6-85c5-e0dd118d9daa" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR04_BufferUsesWaitingFuel" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR04_StatusBoundaries(fuel: 7269, expected: MARGINAL)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="4d6a538f-8677-139a-16ac-ffc0472f95a3">
+      <Execution id="81db1049-91be-446a-b7e0-77cc087ef937" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR04_StatusBoundaries" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidFlight(invalidCase: &quot;zero ground speed&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="415e6a91-f301-d609-adde-9ed93a6b8154">
+      <Execution id="5928a1b6-7fdb-42fc-89cc-d4be02ad90dc" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidFlight" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;percentage above 100&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="d27fd285-e135-0189-b5f7-68c377a3e8d1">
+      <Execution id="1689d2d0-6ee8-43a1-96ca-a3644d217344" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidAircraft" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidFlight(invalidCase: &quot;negative fuel&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="c853fd8a-b760-5481-3530-471db1c47cc4">
+      <Execution id="5046c994-482d-442b-a868-6ac1eb74a20a" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidFlight" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR03_UsesConfiguredSpareMinimum" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="642b67dc-c42f-e705-8637-d207bff096d3">
+      <Execution id="42de340f-3549-456d-b2ec-650bc98fc589" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR03_UsesConfiguredSpareMinimum" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidFlight(invalidCase: &quot;over capacity&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="9a00e82f-00fc-b38a-442c-ebd2c80fc8e1">
+      <Execution id="84af5efa-61b8-41d3-a218-dc460ef98219" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidFlight" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR03_ShortFlightUsesSpareMinimum" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="e5425815-d023-ec16-4ecf-d98045168e2a">
+      <Execution id="6d291d95-1d29-4711-bd09-767ba6e61b0a" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR03_ShortFlightUsesSpareMinimum" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidFlight(invalidCase: &quot;zero distance&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="2c778647-5ac0-100d-679c-1ac1c91b7157">
+      <Execution id="381e0497-bc61-4e8f-b66e-3b7379b453b4" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidFlight" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR04_StatusBoundaries(fuel: 6770, expected: MARGINAL)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="57f45388-e467-8216-4200-ed906bfdf474">
+      <Execution id="eb27b0aa-6653-424d-8083-4c8b347bc2b2" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR04_StatusBoundaries" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;zero capacity&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="42c8db03-8866-f77f-454c-f4e73ae9d787">
+      <Execution id="29a6bcdf-4b81-480e-a231-409c906620b0" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidAircraft" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;zero waiting fuel&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="79aeb89f-ff9a-aa6d-7aa1-fe9ebe21fd18">
+      <Execution id="5e168a09-5f14-4928-97e3-e878107250e8" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidAircraft" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidFlight(invalidCase: &quot;negative ground speed&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="0031c8b2-49f3-f9a7-2830-ac7e11a01420">
+      <Execution id="c1fe1eb8-b661-4915-882a-794bdb5cd81e" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidFlight" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.NFR01_SameInputSameResult" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="52b587de-3817-dbb4-deb9-742144ffaddc">
+      <Execution id="413e2fdd-d24d-46f6-8aa3-c3fac7a07830" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="NFR01_SameInputSameResult" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;zero buffer&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="8c22f84f-2e18-e464-8cb6-93d414975826">
+      <Execution id="8af14518-bfda-44e5-88dc-6d18611e8ddc" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidAircraft" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR03_HeadwindIncreasesTripFuel" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="8bfde3a9-832b-949d-cac8-38e3be98b520">
+      <Execution id="0a2f469e-3467-4a62-8c16-f4bae9a7e132" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR03_HeadwindIncreasesTripFuel" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR03_RangeNeverNegative" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="2f7e78d8-068c-add8-d7f3-6bf6eef96322">
+      <Execution id="be16c7b6-3a61-440e-8970-dd2fc8608b7a" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR03_RangeNeverNegative" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR03_F_RequiredFuel" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="eff360d2-b7fb-50ca-6234-1d3e1726d825">
+      <Execution id="a938fbe1-dc0f-4cd1-8f69-f17fc24f27a5" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR03_F_RequiredFuel" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR04_BufferUsesWaitingFuel(waitingFuel: 2000, fuel: 7270, expected: OK)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="84de3367-7776-81d4-2473-0ece4b4a5a88">
+      <Execution id="3e82c08e-33e7-4f3f-8d23-bc1179788108" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR04_BufferUsesWaitingFuel" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR03_WorkedExampleComponents" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="d4c146f6-96fe-a745-d8ac-8bb3e0ba9acc">
+      <Execution id="99780f78-d5ab-4cad-b1e3-a6624a2d6aea" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR03_WorkedExampleComponents" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR03_E_Boundary" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="a42afe95-583e-e45d-3c33-5f1724af7a54">
+      <Execution id="767422d6-2581-4be6-bd62-ee1790256024" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR03_E_Boundary" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsNullInputs" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="2fc58c11-8cab-54d9-e49b-0790dc953ed8">
+      <Execution id="b64480b3-f0c0-468c-a7f0-4239ffc73b10" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsNullInputs" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;zero reserve&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="dee765b3-e44e-56bb-f83a-697fe7417f1c">
+      <Execution id="bbb6454b-24f9-4da8-9326-06e895fe1e49" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidAircraft" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR03_B_Percentage" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="c2670bf2-0e12-5d52-99db-7cec50678e83">
+      <Execution id="45aa5de8-3ad6-4b64-ba11-18750145ffc1" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR03_B_Percentage" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR03_D_LowFuel" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="9d8a1ece-b5bc-77b8-021f-270f66bc1458">
+      <Execution id="b63d6be5-fe3d-4adc-8104-90f7f44ea279" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR03_D_LowFuel" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;negative percentage&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="02fcd539-9aa2-10a6-b6f7-3f1a250f13af">
+      <Execution id="8ed6db6a-c6a0-4ced-9270-8776e8083357" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidAircraft" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR03_A_Minimum" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="51e25ad9-212f-8a28-237e-55b91b2c674e">
+      <Execution id="ffa96f00-a2c7-4e89-8183-54cce445caf8" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR03_A_Minimum" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidFlight(invalidCase: &quot;negative ground time&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="3ab629f3-c07a-0a69-4915-d179a84968dd">
+      <Execution id="aad0f364-1b8a-4a59-9e5f-4c1a71731203" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidFlight" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;zero speed&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="7f821773-933f-1037-071b-e3b21fc1e77c">
+      <Execution id="0d37afd0-fd39-41e1-ba74-2bbd3c17b268" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidAircraft" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR04_UsesConfiguredBufferMinutes" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="baef3010-7281-14e5-619d-2b5318a7e93c">
+      <Execution id="2d7b0ce0-31f7-452a-af00-d76802aa147b" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR04_UsesConfiguredBufferMinutes" />
+    </UnitTest>
+    <UnitTest name="AFRM.Tests.FuelCalculatorTests.FR02_RejectsInvalidAircraft(invalidCase: &quot;negative ground fuel&quot;)" storage="c:\users\myans\source\repos\afrm-baseline\afrm.tests\bin\release\net10.0\afrm.tests.dll" id="9a61fd61-a7e6-30df-713e-e2dd08173a87">
+      <Execution id="a19d768d-b5e9-45f0-9504-7de4a445ff03" />
+      <TestMethod codeBase="C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\bin\Release\net10.0\AFRM.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="AFRM.Tests.FuelCalculatorTests" name="FR02_RejectsInvalidAircraft" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="a42afe95-583e-e45d-3c33-5f1724af7a54" executionId="767422d6-2581-4be6-bd62-ee1790256024" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="497bc2b0-b115-3583-132a-6da9f639ca5f" executionId="88406c4e-8572-48ef-8b21-3ad11b74a38c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="07eff456-4fc7-0502-51a2-d37dee9cd66b" executionId="7f70a4bb-5e62-478f-a0af-8801e0bfbeff" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9a61fd61-a7e6-30df-713e-e2dd08173a87" executionId="a19d768d-b5e9-45f0-9504-7de4a445ff03" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c82b7dd9-6e8b-c081-4339-253d2ddec047" executionId="039b8561-9775-4258-9b42-ab02ed72cf8b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2f7e78d8-068c-add8-d7f3-6bf6eef96322" executionId="be16c7b6-3a61-440e-8970-dd2fc8608b7a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="642b67dc-c42f-e705-8637-d207bff096d3" executionId="42de340f-3549-456d-b2ec-650bc98fc589" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="84de3367-7776-81d4-2473-0ece4b4a5a88" executionId="3e82c08e-33e7-4f3f-8d23-bc1179788108" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="51e25ad9-212f-8a28-237e-55b91b2c674e" executionId="ffa96f00-a2c7-4e89-8183-54cce445caf8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9eeb4f54-da94-11cc-5972-c6879bd58ffd" executionId="387ef720-146e-47d5-bafe-137d209aff60" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="be93a6ce-82c8-871a-929c-e583f70ac68a" executionId="57a65c67-0251-43f6-85c5-e0dd118d9daa" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="415e6a91-f301-d609-adde-9ed93a6b8154" executionId="5928a1b6-7fdb-42fc-89cc-d4be02ad90dc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ed26b394-2796-9abd-63bc-4297ce7171cf" executionId="228a9875-3831-4943-a4db-a8206368e4b4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8a3c4cc5-d77c-1591-cdf8-df2d0638ff5e" executionId="171b242e-f52e-4017-ae81-76f6d6d6e5e3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3ab629f3-c07a-0a69-4915-d179a84968dd" executionId="aad0f364-1b8a-4a59-9e5f-4c1a71731203" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b5effc60-cd26-9ec7-a76a-0c94a59e39e6" executionId="e3145392-639c-4557-9621-20cc4311bba0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d4c146f6-96fe-a745-d8ac-8bb3e0ba9acc" executionId="99780f78-d5ab-4cad-b1e3-a6624a2d6aea" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="52b587de-3817-dbb4-deb9-742144ffaddc" executionId="413e2fdd-d24d-46f6-8aa3-c3fac7a07830" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="42c8db03-8866-f77f-454c-f4e73ae9d787" executionId="29a6bcdf-4b81-480e-a231-409c906620b0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="baef3010-7281-14e5-619d-2b5318a7e93c" executionId="2d7b0ce0-31f7-452a-af00-d76802aa147b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9a00e82f-00fc-b38a-442c-ebd2c80fc8e1" executionId="84af5efa-61b8-41d3-a218-dc460ef98219" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c2670bf2-0e12-5d52-99db-7cec50678e83" executionId="45aa5de8-3ad6-4b64-ba11-18750145ffc1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0031c8b2-49f3-f9a7-2830-ac7e11a01420" executionId="c1fe1eb8-b661-4915-882a-794bdb5cd81e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="57f45388-e467-8216-4200-ed906bfdf474" executionId="eb27b0aa-6653-424d-8083-4c8b347bc2b2" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c853fd8a-b760-5481-3530-471db1c47cc4" executionId="5046c994-482d-442b-a868-6ac1eb74a20a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="dee765b3-e44e-56bb-f83a-697fe7417f1c" executionId="bbb6454b-24f9-4da8-9326-06e895fe1e49" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7f821773-933f-1037-071b-e3b21fc1e77c" executionId="0d37afd0-fd39-41e1-ba74-2bbd3c17b268" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2fc58c11-8cab-54d9-e49b-0790dc953ed8" executionId="b64480b3-f0c0-468c-a7f0-4239ffc73b10" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d27fd285-e135-0189-b5f7-68c377a3e8d1" executionId="1689d2d0-6ee8-43a1-96ca-a3644d217344" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8bfde3a9-832b-949d-cac8-38e3be98b520" executionId="0a2f469e-3467-4a62-8c16-f4bae9a7e132" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b56a2732-3864-de5b-9f06-129a15845527" executionId="0fdcc55a-6515-4586-9c8c-3684062c675d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9d8a1ece-b5bc-77b8-021f-270f66bc1458" executionId="b63d6be5-fe3d-4adc-8104-90f7f44ea279" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8c22f84f-2e18-e464-8cb6-93d414975826" executionId="8af14518-bfda-44e5-88dc-6d18611e8ddc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2c778647-5ac0-100d-679c-1ac1c91b7157" executionId="381e0497-bc61-4e8f-b66e-3b7379b453b4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="476433bf-94af-67c6-72ac-82e136308dec" executionId="49d1ac86-d7ec-4078-8e0c-8f05576f50c6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e5425815-d023-ec16-4ecf-d98045168e2a" executionId="6d291d95-1d29-4711-bd09-767ba6e61b0a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="efb37c61-cc76-15f9-3a7b-4bc936cd8681" executionId="c6d9dba4-7c12-450f-8532-eb53dbe8d9ba" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="79aeb89f-ff9a-aa6d-7aa1-fe9ebe21fd18" executionId="5e168a09-5f14-4928-97e3-e878107250e8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4d6a538f-8677-139a-16ac-ffc0472f95a3" executionId="81db1049-91be-446a-b7e0-77cc087ef937" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="eff360d2-b7fb-50ca-6234-1d3e1726d825" executionId="a938fbe1-dc0f-4cd1-8f69-f17fc24f27a5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="02fcd539-9aa2-10a6-b6f7-3f1a250f13af" executionId="8ed6db6a-c6a0-4ced-9270-8776e8083357" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Results Not in a List" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="All Loaded Results" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="41" executed="41" passed="38" failed="3" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.12)&#xD;
+[xUnit.net 00:00:00.09]   Discovering: AFRM.Tests&#xD;
+[xUnit.net 00:00:00.26]   Discovered:  AFRM.Tests&#xD;
+[xUnit.net 00:00:00.29]   Starting:    AFRM.Tests&#xD;
+[xUnit.net 00:00:00.40]       At 974.9166666666666666666666667NM the flight had -59.9767441860465116279069768kg remaining.&#xD;
+[xUnit.net 00:00:00.40]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.40]         C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\FuelCalculatorTests.cs(375,0): at AFRM.Tests.FuelCalculatorTests.CheckRange(Flight flight, Decimal expectedRange)&#xD;
+[xUnit.net 00:00:00.40]         C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\FuelCalculatorTests.cs(306,0): at AFRM.Tests.FuelCalculatorTests.FR03_B_Percentage()&#xD;
+[xUnit.net 00:00:00.40]            at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)&#xD;
+[xUnit.net 00:00:00.40]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:00.41]       At 756.24999999999999999999999998NM the flight had -34.9999999999999999999999999kg remaining.&#xD;
+[xUnit.net 00:00:00.41]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.41]         C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\FuelCalculatorTests.cs(375,0): at AFRM.Tests.FuelCalculatorTests.CheckRange(Flight flight, Decimal expectedRange)&#xD;
+[xUnit.net 00:00:00.41]         C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\FuelCalculatorTests.cs(313,0): at AFRM.Tests.FuelCalculatorTests.FR03_C_Crossing()&#xD;
+[xUnit.net 00:00:00.41]            at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)&#xD;
+[xUnit.net 00:00:00.41]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:00.41]       At 625.00000000000000000000000000NM the flight had -0.0000000000000000000000001kg remaining.&#xD;
+[xUnit.net 00:00:00.41]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.41]         C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\FuelCalculatorTests.cs(375,0): at AFRM.Tests.FuelCalculatorTests.CheckRange(Flight flight, Decimal expectedRange)&#xD;
+[xUnit.net 00:00:00.41]         C:\Users\myans\source\repos\AFRM-baseline\AFRM.Tests\FuelCalculatorTests.cs(330,0): at AFRM.Tests.FuelCalculatorTests.FR03_E_Boundary()&#xD;
+[xUnit.net 00:00:00.41]            at System.Reflection.MethodBaseInvoker.InterpretedInvoke_Method(Object obj, IntPtr* args)&#xD;
+[xUnit.net 00:00:00.41]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:00.42]   Finished:    AFRM.Tests&#xD;
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="MDP5470" outcome="Error" timestamp="2026-11-30T21:02:18.2727316+00:00">
+        <Text>[xUnit.net 00:00:00.39]     AFRM.Tests.FuelCalculatorTests.FR03_B_Percentage [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="MDP5470" outcome="Error" timestamp="2026-11-30T21:02:18.2842682+00:00">
+        <Text>[xUnit.net 00:00:00.41]     AFRM.Tests.FuelCalculatorTests.FR03_C_Crossing [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="MDP5470" outcome="Error" timestamp="2026-11-30T21:02:18.2844768+00:00">
+        <Text>[xUnit.net 00:00:00.41]     AFRM.Tests.FuelCalculatorTests.FR03_E_Boundary [FAIL]</Text>
+      </RunInfo>
+    </RunInfos>
+    <CollectorDataEntries>
+      <Collector agentName="MDP5470" uri="datacollector://microsoft/CoverletCodeCoverage/1.0" collectorDisplayName="XPlat code coverage">
+        <UriAttachments>
+          <UriAttachment>
+            <A href="MDP5470\coverage.cobertura.xml"></A>
+          </UriAttachment>
+        </UriAttachments>
+      </Collector>
+    </CollectorDataEntries>
+  </ResultSummary>
+</TestRun>
