@@ -27,7 +27,7 @@ Baseline Tag: v1.0.0
 
 Machine: Dell Precision 5470, Windows 11, .NET SDK 10.0.401.
 
-Dependencies: Microsoft.NET.Test.Sdk 17.14.1, xUnit 2.9.3 and Visual Studio runner 3.1.4, coverlet.collector 6.0.4 
+Dependencies: Microsoft.NET.Test.Sdk 17.14.1, xUnit 2.9.3 and Visual Studio runner 3.1.4, coverlet.collector 10.1.1 
 
 Application inputs: aircraft.json and flights.json
 
