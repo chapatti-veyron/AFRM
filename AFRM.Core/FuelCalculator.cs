@@ -11,7 +11,38 @@ namespace AFRM.Core
             decimal groundSpeed =
                 aircraft.SpeedKt + flight.WindKt;
 
-            decimal tripHours = flight.DistanceNm / groundSpeed;
+            FuelResult result = FuelForDistance(flight, aircraft, flight.DistanceNm);
+
+            result.LeftoverFuelKg =
+                flight.FuelLoadedKg - result.RequiredFuelKg;
+
+            decimal bufferKg =
+                aircraft.WaitingFuelKgph
+                * aircraft.WarningMins / 60;
+
+            result.Status =
+                StatusRules.GetStatus(result.LeftoverFuelKg, bufferKg);
+
+            decimal fixedAllowances =
+                result.RequiredFuelKg - result.TripFuelKg;
+
+            decimal fuelForRange =
+                Math.Max(0, flight.FuelLoadedKg - fixedAllowances);
+
+            decimal hoursForRange =
+                fuelForRange / aircraft.FuelKgph;
+
+            result.EstimatedRangeNm = hoursForRange * groundSpeed;
+
+            return result;
+        }
+
+        private static FuelResult FuelForDistance(Flight flight, AircraftConfig aircraft, decimal distanceNm)
+        {
+            decimal groundSpeed =
+                aircraft.SpeedKt + flight.WindKt;
+
+            decimal tripHours = distanceNm / groundSpeed;
 
             FuelResult result = new FuelResult();
 
@@ -50,27 +81,6 @@ namespace AFRM.Core
                 + result.BackupFuelKg
                 + result.ReserveFuelKg
                 + result.ExtraFuelKg;
-
-            result.LeftoverFuelKg =
-                flight.FuelLoadedKg - result.RequiredFuelKg;
-
-            decimal bufferKg =
-                aircraft.WaitingFuelKgph
-                * aircraft.WarningMins / 60;
-
-            result.Status =
-                StatusRules.GetStatus(result.LeftoverFuelKg, bufferKg);
-
-            decimal fixedAllowances =
-                result.RequiredFuelKg - result.TripFuelKg;
-
-            decimal fuelForRange =
-                Math.Max(0, flight.FuelLoadedKg - fixedAllowances);
-
-            decimal hoursForRange =
-                fuelForRange / aircraft.FuelKgph;
-
-            result.EstimatedRangeNm = hoursForRange * groundSpeed;
 
             return result;
         }
