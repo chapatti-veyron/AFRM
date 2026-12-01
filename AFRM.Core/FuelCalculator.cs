@@ -29,6 +29,9 @@ namespace AFRM.Core
                 distance => FuelForDistance(flight, aircraft, distance).RequiredFuelKg,
                 flight.FuelLoadedKg, upperBound);
 
+            result.OkRangeNm = FindRange(distance => FuelForDistance(flight, aircraft, distance).RequiredFuelKg,
+                flight.FuelLoadedKg - bufferKg, upperBound);
+
             return result;
         }
 

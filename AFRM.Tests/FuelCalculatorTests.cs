@@ -350,6 +350,51 @@ namespace AFRM.Tests
                 $"Required fuel dropped from {fuelAt625}kg at 625NM to {fuelAt650}kg at 650NM.");
         }
 
+        [Theory]
+        [InlineData("A", 6110, 616.25)]
+        [InlineData("B", 7800, 964.68)]
+        [InlineData("C", 5700, 750)]
+        [InlineData("E", 5000, 625)]
+        public void FR03_G_OkRange(string caseId, int fuelLoadedKg, double expectedRange)
+        {
+            const decimal fuelToleranceKg = 0.000001m;
+
+            AircraftConfig aircraft = CreateAircraft();
+            Flight flight = CreateOkRangeFlight(caseId, fuelLoadedKg);
+
+            FuelResult result = FuelCalculator.Calculate(flight, aircraft);
+
+            decimal expected = (decimal)expectedRange;
+            Assert.InRange(result.OkRangeNm, expected - 0.01m, expected + 0.01m);
+
+            flight.DistanceNm = result.OkRangeNm;
+            FuelResult replanned = FuelCalculator.Calculate(flight, aircraft);
+
+            Assert.True(replanned.LeftoverFuelKg >= 500m - fuelToleranceKg,
+                $"At {result.OkRangeNm}NM the flight had {replanned.LeftoverFuelKg}kg remaining.");
+            Assert.Equal(FuelStatus.OK, replanned.Status);
+        }
+
+        [Theory]
+        [InlineData("A", 6110)]
+        [InlineData("B", 7800)]
+        [InlineData("C", 5700)]
+        [InlineData("D", 1600)]
+        [InlineData("E", 5000)]
+        public void FR03_H_OkRangeLimit(string caseId, int fuelLoadedKg)
+        {
+            Flight flight = CreateOkRangeFlight(caseId, fuelLoadedKg);
+            FuelResult result = FuelCalculator.Calculate(flight, CreateAircraft());
+
+            if (caseId == "D")
+            {
+                Assert.Equal(0m, result.OkRangeNm);
+            }
+
+            Assert.True(result.OkRangeNm <= result.EstimatedRangeNm,
+                $"OK range was {result.OkRangeNm}NM and estimated range was {result.EstimatedRangeNm}NM.");
+        }
+
         [Fact]
         public void FR03_I_FallingRule()
         {
@@ -396,6 +441,27 @@ namespace AFRM.Tests
                 ExtraFuelKg = 0,
                 FuelLoadedKg = fuelLoadedKg
             };
+        }
+        private static Flight CreateOkRangeFlight(string caseId, int fuelLoadedKg)
+        {
+            Flight flight = CreateRangeFlight(fuelLoadedKg);
+
+            if (caseId == "A")
+            {
+                flight.Id = "S-020";
+                flight.GroundTimeMins = 25;
+                flight.BackupDistanceNm = 170;
+            }
+            else if (caseId == "B")
+            {
+                flight.Id = "S-005";
+                flight.DistanceNm = 760;
+                flight.WindKt = -20;
+                flight.GroundTimeMins = 20;
+                flight.BackupDistanceNm = 80;
+            }
+
+            return flight;
         }
 
         private static void CheckRange(Flight flight, decimal expectedRange)

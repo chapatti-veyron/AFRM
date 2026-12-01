@@ -20,6 +20,8 @@ namespace AFRM.Core
 
         public decimal EstimatedRangeNm { get; set; }
 
+        public decimal OkRangeNm { get; set; }
+
         public FuelStatus Status { get; set; }
     }
 }

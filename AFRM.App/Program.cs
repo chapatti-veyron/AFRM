@@ -78,6 +78,9 @@ namespace AFRM.App
                         statusText = "INSUFFICIENT_FUEL";
                     }
 
+                    decimal estimatedRange = Math.Floor(result.EstimatedRangeNm * 10) / 10;
+                    decimal okRange = Math.Floor(result.OkRangeNm * 10) / 10;
+
                     Console.WriteLine();
                     Console.WriteLine($"{flight.Id}: {statusText}");
                     Console.WriteLine(
@@ -96,8 +99,8 @@ namespace AFRM.App
                         $"  Required fuel: {result.RequiredFuelKg:F1} kg");
                     Console.WriteLine(
                         $"  Leftover fuel: {result.LeftoverFuelKg:F1} kg");
-                    Console.WriteLine(
-                        $"  Estimated range: {result.EstimatedRangeNm:F1} NM");
+                    Console.WriteLine($"  Estimated range: {estimatedRange:F1} NM");
+                    Console.WriteLine($"  OK range: {okRange:F1} NM");
                 }
 
                 return 0;
