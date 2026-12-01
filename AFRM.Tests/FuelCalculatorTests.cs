@@ -429,6 +429,49 @@ namespace AFRM.Tests
             Assert.True(pastRange.LeftoverFuelKg < -fuelToleranceKg);
         }
 
+        [Fact]
+        public void FR03_NegativeUpperBound()
+        {
+            Assert.Throws<ArgumentException>(() =>
+                FuelCalculator.FindRange(distance => distance, 50m, -1m));
+        }
+
+        [Fact]
+        public void FR03_FeasibleUpperBound()
+        {
+            decimal range = FuelCalculator.FindRange(distance => distance, 50m, 50m);
+
+            Assert.Equal(50m, range);
+        }
+
+        [Theory]
+        [InlineData(5)]
+        [InlineData(35)]
+        public void FR03_InvalidMiddleFuel(int middleFuel)
+        {
+            decimal FuelRule(decimal distance)
+            {
+                if (distance == 10m)
+                {
+                    return middleFuel;
+                }
+
+                return 10m + distance;
+            }
+
+            Assert.Throws<InvalidOperationException>(() =>
+                FuelCalculator.FindRange(FuelRule, 20m, 20m));
+        }
+
+        [Fact]
+        public void FR03_StepLimit()
+        {
+            InvalidOperationException error = Assert.Throws<InvalidOperationException>(() =>
+                FuelCalculator.FindRange(distance => distance, 0m, decimal.MaxValue));
+
+            Assert.Equal("Range search exceeded 100 steps.", error.Message);
+        }
+
         private static Flight CreateRangeFlight(decimal fuelLoadedKg)
         {
             return new Flight

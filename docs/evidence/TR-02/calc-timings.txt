@@ -1,0 +1,8 @@
+run 1: 418.882ms, 0.020944ms/call
+run 2: 311.585ms, 0.015579ms/call
+run 3: 313.406ms, 0.015670ms/call
+run 4: 306.705ms, 0.015335ms/call
+run 5: 311.145ms, 0.015557ms/call
+mean 332.345ms/run
+range 306.705 to 418.882ms/run
+total 102724451.02nm

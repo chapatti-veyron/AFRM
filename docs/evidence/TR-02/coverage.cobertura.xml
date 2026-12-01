@@ -1,0 +1,732 @@
+<?xml version="1.0" encoding="utf-8"?>
+<coverage line-rate="1" branch-rate="1" version="1.9" timestamp="1796152251" lines-covered="164" lines-valid="164" branches-covered="66" branches-valid="66">
+  <sources>
+    <source>C:/Users/myans/source/repos/AFRM-baseline/AFRM.Core/</source>
+  </sources>
+  <packages>
+    <package name="AFRM.Core" line-rate="1" branch-rate="1" complexity="95">
+      <classes>
+        <class name="AFRM.Core.AircraftConfig" filename="AircraftConfig.cs" line-rate="1" branch-rate="1" complexity="9">
+          <methods>
+            <method name="get_SpeedKt" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="8" hits="1810" branch="False" />
+              </lines>
+            </method>
+            <method name="get_FuelCapacityKg" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="11" hits="159" branch="False" />
+              </lines>
+            </method>
+            <method name="get_GroundFuelKgph" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="14" hits="1747" branch="False" />
+              </lines>
+            </method>
+            <method name="get_FuelKgph" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="17" hits="3365" branch="False" />
+              </lines>
+            </method>
+            <method name="get_MinSpareMins" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="20" hits="1720" branch="False" />
+              </lines>
+            </method>
+            <method name="get_WaitingFuelKgph" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="23" hits="3368" branch="False" />
+              </lines>
+            </method>
+            <method name="get_SparePerc" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="26" hits="1783" branch="False" />
+              </lines>
+            </method>
+            <method name="get_ReserveMins" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="29" hits="1718" branch="False" />
+              </lines>
+            </method>
+            <method name="get_WarningMins" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="32" hits="154" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="8" hits="1810" branch="False" />
+            <line number="11" hits="159" branch="False" />
+            <line number="14" hits="1747" branch="False" />
+            <line number="17" hits="3365" branch="False" />
+            <line number="20" hits="1720" branch="False" />
+            <line number="23" hits="3368" branch="False" />
+            <line number="26" hits="1783" branch="False" />
+            <line number="29" hits="1718" branch="False" />
+            <line number="32" hits="154" branch="False" />
+          </lines>
+        </class>
+        <class name="AFRM.Core.Flight" filename="Flight.cs" line-rate="1" branch-rate="1" complexity="7">
+          <methods>
+            <method name="get_Id" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="8" hits="163" branch="False" />
+              </lines>
+            </method>
+            <method name="get_DistanceNm" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="11" hits="166" branch="False" />
+              </lines>
+            </method>
+            <method name="get_WindKt" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="14" hits="1760" branch="False" />
+              </lines>
+            </method>
+            <method name="get_GroundTimeMins" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="17" hits="1763" branch="False" />
+              </lines>
+            </method>
+            <method name="get_BackupDistanceNm" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="20" hits="1713" branch="False" />
+              </lines>
+            </method>
+            <method name="get_ExtraFuelKg" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="23" hits="1705" branch="False" />
+              </lines>
+            </method>
+            <method name="get_FuelLoadedKg" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="26" hits="322" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="8" hits="163" branch="False" />
+            <line number="11" hits="166" branch="False" />
+            <line number="14" hits="1760" branch="False" />
+            <line number="17" hits="1763" branch="False" />
+            <line number="20" hits="1713" branch="False" />
+            <line number="23" hits="1705" branch="False" />
+            <line number="26" hits="322" branch="False" />
+          </lines>
+        </class>
+        <class name="AFRM.Core.FuelCalculator" filename="FuelCalculator.cs" line-rate="1" branch-rate="1" complexity="64">
+          <methods>
+            <method name="Calculate" signature="(AFRM.Core.Flight,AFRM.Core.AircraftConfig)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="9" hits="65" branch="False" />
+                <line number="11" hits="43" branch="False" />
+                <line number="12" hits="43" branch="False" />
+                <line number="14" hits="43" branch="False" />
+                <line number="16" hits="43" branch="False" />
+                <line number="17" hits="43" branch="False" />
+                <line number="19" hits="43" branch="False" />
+                <line number="20" hits="43" branch="False" />
+                <line number="21" hits="43" branch="False" />
+                <line number="23" hits="43" branch="False" />
+                <line number="24" hits="43" branch="False" />
+                <line number="26" hits="43" branch="False" />
+                <line number="28" hits="43" branch="False" />
+                <line number="29" hits="790" branch="False" />
+                <line number="30" hits="43" branch="False" />
+                <line number="32" hits="817" branch="False" />
+                <line number="33" hits="43" branch="False" />
+                <line number="35" hits="43" branch="False" />
+              </lines>
+            </method>
+            <method name="FindRange" signature="(System.Func`2&lt;System.Decimal,System.Decimal&gt;,System.Decimal,System.Decimal)" line-rate="1" branch-rate="1" complexity="18">
+              <lines>
+                <line number="43" hits="92" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="11" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="45" hits="1" branch="False" />
+                <line number="48" hits="91" branch="False" />
+                <line number="49" hits="91" branch="False" />
+                <line number="50" hits="91" branch="False" />
+                <line number="52" hits="91" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="49" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="54" hits="5" branch="False" />
+                <line number="57" hits="86" branch="False" />
+                <line number="59" hits="86" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="72" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="61" hits="1" branch="False" />
+                <line number="64" hits="85" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="92" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="66" hits="1" branch="False" />
+                <line number="69" hits="84" branch="False" />
+                <line number="71" hits="1581" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="237" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="73" hits="1500" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="105" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="75" hits="1" branch="False" />
+                <line number="78" hits="1499" branch="False" />
+                <line number="79" hits="1499" branch="False" />
+                <line number="81" hits="1499" branch="True" condition-coverage="100% (4/4)">
+                  <conditions>
+                    <condition number="162" type="jump" coverage="100%" />
+                    <condition number="172" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="83" hits="2" branch="False" />
+                <line number="86" hits="1497" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="193" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="88" hits="699" branch="False" />
+                <line number="89" hits="699" branch="False" />
+                <line number="93" hits="798" branch="False" />
+                <line number="94" hits="798" branch="False" />
+                <line number="97" hits="1497" branch="False" />
+                <line number="100" hits="81" branch="False" />
+              </lines>
+            </method>
+            <method name="FuelForDistance" signature="(AFRM.Core.Flight,AFRM.Core.AircraftConfig,System.Decimal)" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="105" hits="1607" branch="False" />
+                <line number="106" hits="1607" branch="False" />
+                <line number="108" hits="1607" branch="False" />
+                <line number="110" hits="1607" branch="False" />
+                <line number="112" hits="1607" branch="False" />
+                <line number="113" hits="1607" branch="False" />
+                <line number="115" hits="1607" branch="False" />
+                <line number="116" hits="1607" branch="False" />
+                <line number="118" hits="1607" branch="False" />
+                <line number="119" hits="1607" branch="False" />
+                <line number="121" hits="1607" branch="False" />
+                <line number="122" hits="1607" branch="False" />
+                <line number="123" hits="1607" branch="False" />
+                <line number="125" hits="1607" branch="False" />
+                <line number="126" hits="1607" branch="False" />
+                <line number="128" hits="1607" branch="False" />
+                <line number="129" hits="1607" branch="False" />
+                <line number="131" hits="1607" branch="False" />
+                <line number="132" hits="1607" branch="False" />
+                <line number="134" hits="1607" branch="False" />
+                <line number="135" hits="1607" branch="False" />
+                <line number="136" hits="1607" branch="False" />
+                <line number="138" hits="1607" branch="False" />
+                <line number="140" hits="1607" branch="False" />
+                <line number="141" hits="1607" branch="False" />
+                <line number="142" hits="1607" branch="False" />
+                <line number="143" hits="1607" branch="False" />
+                <line number="144" hits="1607" branch="False" />
+                <line number="145" hits="1607" branch="False" />
+                <line number="146" hits="1607" branch="False" />
+                <line number="148" hits="1607" branch="False" />
+              </lines>
+            </method>
+            <method name="Validate" signature="(AFRM.Core.Flight,AFRM.Core.AircraftConfig)" line-rate="1" branch-rate="1" complexity="44">
+              <lines>
+                <line number="153" hits="65" branch="True" condition-coverage="100% (4/4)">
+                  <conditions>
+                    <condition number="1" type="jump" coverage="100%" />
+                    <condition number="4" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="155" hits="2" branch="False" />
+                <line number="156" hits="2" branch="False" />
+                <line number="159" hits="63" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="33" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="161" hits="1" branch="False" />
+                <line number="162" hits="1" branch="False" />
+                <line number="165" hits="62" branch="True" condition-coverage="100% (4/4)">
+                  <conditions>
+                    <condition number="62" type="jump" coverage="100%" />
+                    <condition number="82" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="166" hits="62" branch="False" />
+                <line number="168" hits="2" branch="False" />
+                <line number="169" hits="2" branch="False" />
+                <line number="172" hits="60" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="111" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="174" hits="1" branch="False" />
+                <line number="175" hits="1" branch="False" />
+                <line number="178" hits="59" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="140" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="180" hits="1" branch="False" />
+                <line number="181" hits="1" branch="False" />
+                <line number="184" hits="58" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="169" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="186" hits="1" branch="False" />
+                <line number="187" hits="1" branch="False" />
+                <line number="190" hits="57" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="198" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="192" hits="1" branch="False" />
+                <line number="193" hits="1" branch="False" />
+                <line number="196" hits="56" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="227" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="198" hits="1" branch="False" />
+                <line number="199" hits="1" branch="False" />
+                <line number="202" hits="55" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="256" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="204" hits="1" branch="False" />
+                <line number="205" hits="1" branch="False" />
+                <line number="208" hits="54" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="285" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="210" hits="1" branch="False" />
+                <line number="211" hits="1" branch="False" />
+                <line number="214" hits="53" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="309" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="216" hits="1" branch="False" />
+                <line number="219" hits="52" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="338" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="221" hits="1" branch="False" />
+                <line number="222" hits="1" branch="False" />
+                <line number="225" hits="51" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="378" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="227" hits="2" branch="False" />
+                <line number="228" hits="2" branch="False" />
+                <line number="231" hits="49" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="407" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="233" hits="1" branch="False" />
+                <line number="234" hits="1" branch="False" />
+                <line number="237" hits="48" branch="True" condition-coverage="100% (4/4)">
+                  <conditions>
+                    <condition number="436" type="jump" coverage="100%" />
+                    <condition number="454" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="239" hits="1" branch="False" />
+                <line number="240" hits="1" branch="False" />
+                <line number="243" hits="47" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="483" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="245" hits="1" branch="False" />
+                <line number="246" hits="1" branch="False" />
+                <line number="249" hits="46" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="512" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="251" hits="1" branch="False" />
+                <line number="252" hits="1" branch="False" />
+                <line number="255" hits="45" branch="True" condition-coverage="100% (4/4)">
+                  <conditions>
+                    <condition number="541" type="jump" coverage="100%" />
+                    <condition number="560" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="256" hits="45" branch="False" />
+                <line number="258" hits="2" branch="False" />
+                <line number="259" hits="2" branch="False" />
+                <line number="261" hits="43" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="9" hits="65" branch="False" />
+            <line number="11" hits="43" branch="False" />
+            <line number="12" hits="43" branch="False" />
+            <line number="14" hits="43" branch="False" />
+            <line number="16" hits="43" branch="False" />
+            <line number="17" hits="43" branch="False" />
+            <line number="19" hits="43" branch="False" />
+            <line number="20" hits="43" branch="False" />
+            <line number="21" hits="43" branch="False" />
+            <line number="23" hits="43" branch="False" />
+            <line number="24" hits="43" branch="False" />
+            <line number="26" hits="43" branch="False" />
+            <line number="28" hits="43" branch="False" />
+            <line number="29" hits="790" branch="False" />
+            <line number="30" hits="43" branch="False" />
+            <line number="32" hits="817" branch="False" />
+            <line number="33" hits="43" branch="False" />
+            <line number="35" hits="43" branch="False" />
+            <line number="43" hits="92" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="11" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="45" hits="1" branch="False" />
+            <line number="48" hits="91" branch="False" />
+            <line number="49" hits="91" branch="False" />
+            <line number="50" hits="91" branch="False" />
+            <line number="52" hits="91" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="49" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="54" hits="5" branch="False" />
+            <line number="57" hits="86" branch="False" />
+            <line number="59" hits="86" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="72" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="61" hits="1" branch="False" />
+            <line number="64" hits="85" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="92" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="66" hits="1" branch="False" />
+            <line number="69" hits="84" branch="False" />
+            <line number="71" hits="1581" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="237" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="73" hits="1500" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="105" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="75" hits="1" branch="False" />
+            <line number="78" hits="1499" branch="False" />
+            <line number="79" hits="1499" branch="False" />
+            <line number="81" hits="1499" branch="True" condition-coverage="100% (4/4)">
+              <conditions>
+                <condition number="162" type="jump" coverage="100%" />
+                <condition number="172" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="83" hits="2" branch="False" />
+            <line number="86" hits="1497" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="193" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="88" hits="699" branch="False" />
+            <line number="89" hits="699" branch="False" />
+            <line number="93" hits="798" branch="False" />
+            <line number="94" hits="798" branch="False" />
+            <line number="97" hits="1497" branch="False" />
+            <line number="100" hits="81" branch="False" />
+            <line number="105" hits="1607" branch="False" />
+            <line number="106" hits="1607" branch="False" />
+            <line number="108" hits="1607" branch="False" />
+            <line number="110" hits="1607" branch="False" />
+            <line number="112" hits="1607" branch="False" />
+            <line number="113" hits="1607" branch="False" />
+            <line number="115" hits="1607" branch="False" />
+            <line number="116" hits="1607" branch="False" />
+            <line number="118" hits="1607" branch="False" />
+            <line number="119" hits="1607" branch="False" />
+            <line number="121" hits="1607" branch="False" />
+            <line number="122" hits="1607" branch="False" />
+            <line number="123" hits="1607" branch="False" />
+            <line number="125" hits="1607" branch="False" />
+            <line number="126" hits="1607" branch="False" />
+            <line number="128" hits="1607" branch="False" />
+            <line number="129" hits="1607" branch="False" />
+            <line number="131" hits="1607" branch="False" />
+            <line number="132" hits="1607" branch="False" />
+            <line number="134" hits="1607" branch="False" />
+            <line number="135" hits="1607" branch="False" />
+            <line number="136" hits="1607" branch="False" />
+            <line number="138" hits="1607" branch="False" />
+            <line number="140" hits="1607" branch="False" />
+            <line number="141" hits="1607" branch="False" />
+            <line number="142" hits="1607" branch="False" />
+            <line number="143" hits="1607" branch="False" />
+            <line number="144" hits="1607" branch="False" />
+            <line number="145" hits="1607" branch="False" />
+            <line number="146" hits="1607" branch="False" />
+            <line number="148" hits="1607" branch="False" />
+            <line number="153" hits="65" branch="True" condition-coverage="100% (4/4)">
+              <conditions>
+                <condition number="1" type="jump" coverage="100%" />
+                <condition number="4" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="155" hits="2" branch="False" />
+            <line number="156" hits="2" branch="False" />
+            <line number="159" hits="63" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="33" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="161" hits="1" branch="False" />
+            <line number="162" hits="1" branch="False" />
+            <line number="165" hits="62" branch="True" condition-coverage="100% (4/4)">
+              <conditions>
+                <condition number="62" type="jump" coverage="100%" />
+                <condition number="82" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="166" hits="62" branch="False" />
+            <line number="168" hits="2" branch="False" />
+            <line number="169" hits="2" branch="False" />
+            <line number="172" hits="60" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="111" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="174" hits="1" branch="False" />
+            <line number="175" hits="1" branch="False" />
+            <line number="178" hits="59" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="140" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="180" hits="1" branch="False" />
+            <line number="181" hits="1" branch="False" />
+            <line number="184" hits="58" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="169" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="186" hits="1" branch="False" />
+            <line number="187" hits="1" branch="False" />
+            <line number="190" hits="57" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="198" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="192" hits="1" branch="False" />
+            <line number="193" hits="1" branch="False" />
+            <line number="196" hits="56" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="227" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="198" hits="1" branch="False" />
+            <line number="199" hits="1" branch="False" />
+            <line number="202" hits="55" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="256" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="204" hits="1" branch="False" />
+            <line number="205" hits="1" branch="False" />
+            <line number="208" hits="54" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="285" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="210" hits="1" branch="False" />
+            <line number="211" hits="1" branch="False" />
+            <line number="214" hits="53" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="309" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="216" hits="1" branch="False" />
+            <line number="219" hits="52" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="338" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="221" hits="1" branch="False" />
+            <line number="222" hits="1" branch="False" />
+            <line number="225" hits="51" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="378" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="227" hits="2" branch="False" />
+            <line number="228" hits="2" branch="False" />
+            <line number="231" hits="49" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="407" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="233" hits="1" branch="False" />
+            <line number="234" hits="1" branch="False" />
+            <line number="237" hits="48" branch="True" condition-coverage="100% (4/4)">
+              <conditions>
+                <condition number="436" type="jump" coverage="100%" />
+                <condition number="454" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="239" hits="1" branch="False" />
+            <line number="240" hits="1" branch="False" />
+            <line number="243" hits="47" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="483" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="245" hits="1" branch="False" />
+            <line number="246" hits="1" branch="False" />
+            <line number="249" hits="46" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="512" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="251" hits="1" branch="False" />
+            <line number="252" hits="1" branch="False" />
+            <line number="255" hits="45" branch="True" condition-coverage="100% (4/4)">
+              <conditions>
+                <condition number="541" type="jump" coverage="100%" />
+                <condition number="560" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="256" hits="45" branch="False" />
+            <line number="258" hits="2" branch="False" />
+            <line number="259" hits="2" branch="False" />
+            <line number="261" hits="43" branch="False" />
+          </lines>
+        </class>
+        <class name="AFRM.Core.FuelResult" filename="FuelResult.cs" line-rate="1" branch-rate="1" complexity="11">
+          <methods>
+            <method name="get_GroundFuelKg" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="5" hits="3217" branch="False" />
+              </lines>
+            </method>
+            <method name="get_TripFuelKg" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="7" hits="4826" branch="False" />
+              </lines>
+            </method>
+            <method name="get_SpareFuelKg" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="9" hits="3219" branch="False" />
+              </lines>
+            </method>
+            <method name="get_BackupFuelKg" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="11" hits="3218" branch="False" />
+              </lines>
+            </method>
+            <method name="get_ReserveFuelKg" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="13" hits="3217" branch="False" />
+              </lines>
+            </method>
+            <method name="get_ExtraFuelKg" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="15" hits="3217" branch="False" />
+              </lines>
+            </method>
+            <method name="get_RequiredFuelKg" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="17" hits="3221" branch="False" />
+              </lines>
+            </method>
+            <method name="get_LeftoverFuelKg" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="19" hits="110" branch="False" />
+              </lines>
+            </method>
+            <method name="get_EstimatedRangeNm" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="21" hits="64" branch="False" />
+              </lines>
+            </method>
+            <method name="get_OkRangeNm" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="23" hits="66" branch="False" />
+              </lines>
+            </method>
+            <method name="get_Status" signature="()" line-rate="1" branch-rate="1" complexity="1">
+              <lines>
+                <line number="25" hits="59" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="5" hits="3217" branch="False" />
+            <line number="7" hits="4826" branch="False" />
+            <line number="9" hits="3219" branch="False" />
+            <line number="11" hits="3218" branch="False" />
+            <line number="13" hits="3217" branch="False" />
+            <line number="15" hits="3217" branch="False" />
+            <line number="17" hits="3221" branch="False" />
+            <line number="19" hits="110" branch="False" />
+            <line number="21" hits="64" branch="False" />
+            <line number="23" hits="66" branch="False" />
+            <line number="25" hits="59" branch="False" />
+          </lines>
+        </class>
+        <class name="AFRM.Core.StatusRules" filename="StatusRules.cs" line-rate="1" branch-rate="1" complexity="4">
+          <methods>
+            <method name="GetStatus" signature="(System.Decimal,System.Decimal)" line-rate="1" branch-rate="1" complexity="4">
+              <lines>
+                <line number="7" hits="43" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="11" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="9" hits="9" branch="False" />
+                <line number="12" hits="34" branch="True" condition-coverage="100% (2/2)">
+                  <conditions>
+                    <condition number="22" type="jump" coverage="100%" />
+                  </conditions>
+                </line>
+                <line number="14" hits="11" branch="False" />
+                <line number="17" hits="23" branch="False" />
+              </lines>
+            </method>
+          </methods>
+          <lines>
+            <line number="7" hits="43" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="11" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="9" hits="9" branch="False" />
+            <line number="12" hits="34" branch="True" condition-coverage="100% (2/2)">
+              <conditions>
+                <condition number="22" type="jump" coverage="100%" />
+              </conditions>
+            </line>
+            <line number="14" hits="11" branch="False" />
+            <line number="17" hits="23" branch="False" />
+          </lines>
+        </class>
+      </classes>
+    </package>
+  </packages>
+</coverage>
