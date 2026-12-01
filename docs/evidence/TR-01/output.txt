@@ -1,0 +1,221 @@
+AFRM
+
+S-001: INSUFFICIENT_FUEL
+  Ground fuel: 150.0 kg
+  Trip fuel: 1021.3 kg
+  Spare fuel: 166.7 kg
+  Backup fuel: 766.0 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 0.0 kg
+  Required fuel: 3103.9 kg
+  Leftover fuel: -253.9 kg
+  Estimated range: 150.3 NM
+
+S-002: INSUFFICIENT_FUEL
+  Ground fuel: 200.0 kg
+  Trip fuel: 9230.8 kg
+  Spare fuel: 461.5 kg
+  Backup fuel: 307.7 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 0.0 kg
+  Required fuel: 11200.0 kg
+  Leftover fuel: -390.0 kg
+  Estimated range: 1436.6 NM
+
+S-003: OK
+  Ground fuel: 250.0 kg
+  Trip fuel: 6563.3 kg
+  Spare fuel: 328.2 kg
+  Backup fuel: 440.8 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 200.0 kg
+  Required fuel: 8782.2 kg
+  Leftover fuel: 707.8 kg
+  Estimated range: 1484.5 NM
+
+S-004: OK
+  Ground fuel: 200.0 kg
+  Trip fuel: 3687.8 kg
+  Spare fuel: 184.4 kg
+  Backup fuel: 292.7 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 0.0 kg
+  Required fuel: 5364.9 kg
+  Leftover fuel: 595.1 kg
+  Estimated range: 731.7 NM
+
+S-005: OK
+  Ground fuel: 200.0 kg
+  Trip fuel: 4241.9 kg
+  Spare fuel: 212.1 kg
+  Backup fuel: 446.5 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 0.0 kg
+  Required fuel: 6100.5 kg
+  Leftover fuel: 1199.5 kg
+  Estimated range: 974.9 NM
+
+S-006: OK
+  Ground fuel: 100.0 kg
+  Trip fuel: 7668.3 kg
+  Spare fuel: 383.4 kg
+  Backup fuel: 351.2 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 0.0 kg
+  Required fuel: 9502.9 kg
+  Leftover fuel: 707.1 kg
+  Estimated range: 1430.8 NM
+
+S-007: MARGINAL
+  Ground fuel: 150.0 kg
+  Trip fuel: 6331.9 kg
+  Spare fuel: 316.6 kg
+  Backup fuel: 970.2 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 100.0 kg
+  Required fuel: 8868.7 kg
+  Leftover fuel: 171.3 kg
+  Estimated range: 1273.5 NM
+
+S-008: MARGINAL
+  Ground fuel: 100.0 kg
+  Trip fuel: 3907.0 kg
+  Spare fuel: 195.3 kg
+  Backup fuel: 279.1 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 0.0 kg
+  Required fuel: 5481.4 kg
+  Leftover fuel: 188.6 kg
+  Estimated range: 733.8 NM
+
+S-009: INSUFFICIENT_FUEL
+  Ground fuel: 250.0 kg
+  Trip fuel: 6269.4 kg
+  Spare fuel: 313.5 kg
+  Backup fuel: 244.9 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 0.0 kg
+  Required fuel: 8077.8 kg
+  Leftover fuel: -497.8 kg
+  Estimated range: 1178.4 NM
+
+S-010: MARGINAL
+  Ground fuel: 100.0 kg
+  Trip fuel: 5907.7 kg
+  Spare fuel: 295.4 kg
+  Backup fuel: 615.4 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 0.0 kg
+  Required fuel: 7918.5 kg
+  Leftover fuel: 381.5 kg
+  Estimated range: 1022.0 NM
+
+S-011: INSUFFICIENT_FUEL
+  Ground fuel: 250.0 kg
+  Trip fuel: 4853.3 kg
+  Spare fuel: 242.7 kg
+  Backup fuel: 640.0 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 0.0 kg
+  Required fuel: 6986.0 kg
+  Leftover fuel: -496.0 kg
+  Estimated range: 817.0 NM
+
+S-012: MARGINAL
+  Ground fuel: 150.0 kg
+  Trip fuel: 4053.3 kg
+  Spare fuel: 202.7 kg
+  Backup fuel: 800.0 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 0.0 kg
+  Required fuel: 6206.0 kg
+  Leftover fuel: 444.0 kg
+  Estimated range: 843.3 NM
+
+S-013: INSUFFICIENT_FUEL
+  Ground fuel: 100.0 kg
+  Trip fuel: 7317.1 kg
+  Spare fuel: 365.9 kg
+  Backup fuel: 468.3 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 100.0 kg
+  Required fuel: 9351.2 kg
+  Leftover fuel: -431.2 kg
+  Estimated range: 1176.3 NM
+
+S-014: INSUFFICIENT_FUEL
+  Ground fuel: 150.0 kg
+  Trip fuel: 7466.7 kg
+  Spare fuel: 373.3 kg
+  Backup fuel: 960.0 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 0.0 kg
+  Required fuel: 9950.0 kg
+  Leftover fuel: -140.0 kg
+  Estimated range: 1373.8 NM
+
+S-015: MARGINAL
+  Ground fuel: 200.0 kg
+  Trip fuel: 2859.6 kg
+  Spare fuel: 166.7 kg
+  Backup fuel: 919.1 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 100.0 kg
+  Required fuel: 5245.4 kg
+  Leftover fuel: 344.6 kg
+  Estimated range: 627.5 NM
+
+S-016: OK
+  Ground fuel: 150.0 kg
+  Trip fuel: 5004.3 kg
+  Spare fuel: 250.2 kg
+  Backup fuel: 714.9 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 200.0 kg
+  Required fuel: 7319.4 kg
+  Leftover fuel: 670.6 kg
+  Estimated range: 1111.3 NM
+
+S-017: MARGINAL
+  Ground fuel: 250.0 kg
+  Trip fuel: 5120.0 kg
+  Spare fuel: 256.0 kg
+  Backup fuel: 320.0 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 200.0 kg
+  Required fuel: 7146.0 kg
+  Leftover fuel: 264.0 kg
+  Estimated range: 1009.5 NM
+
+S-018: MARGINAL
+  Ground fuel: 250.0 kg
+  Trip fuel: 7466.7 kg
+  Spare fuel: 373.3 kg
+  Backup fuel: 266.7 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 100.0 kg
+  Required fuel: 9456.7 kg
+  Leftover fuel: 253.3 kg
+  Estimated range: 1447.5 NM
+
+S-019: INSUFFICIENT_FUEL
+  Ground fuel: 150.0 kg
+  Trip fuel: 6753.5 kg
+  Spare fuel: 337.7 kg
+  Backup fuel: 502.3 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 0.0 kg
+  Required fuel: 8743.5 kg
+  Leftover fuel: -423.5 kg
+  Estimated range: 1134.1 NM
+
+S-020: OK
+  Ground fuel: 250.0 kg
+  Trip fuel: 2400.0 kg
+  Spare fuel: 166.7 kg
+  Backup fuel: 906.7 kg
+  Reserve fuel: 1000.0 kg
+  Extra fuel: 0.0 kg
+  Required fuel: 4723.3 kg
+  Leftover fuel: 886.7 kg
+  Estimated range: 616.2 NM

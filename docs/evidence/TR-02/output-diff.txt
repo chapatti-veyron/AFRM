@@ -1,0 +1,215 @@
+Comparing files DOCS\EVIDENCE\TR-01\output.txt and DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+***** DOCS\EVIDENCE\TR-01\output.txt
+  Leftover fuel: -253.9 kg
+  Estimated range: 150.3 NM
+
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  Leftover fuel: -253.9 kg
+  Estimated range: 150.2 NM
+  OK range: 52.3 NM
+
+*****
+
+***** DOCS\EVIDENCE\TR-01\output.txt
+  Leftover fuel: -390.0 kg
+  Estimated range: 1436.6 NM
+
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  Leftover fuel: -390.0 kg
+  Estimated range: 1439.6 NM
+  OK range: 1362.2 NM
+
+*****
+
+***** DOCS\EVIDENCE\TR-01\output.txt
+  Leftover fuel: 707.8 kg
+  Estimated range: 1484.5 NM
+
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  Leftover fuel: 707.8 kg
+  Estimated range: 1477.6 NM
+  OK range: 1380.3 NM
+
+*****
+
+***** DOCS\EVIDENCE\TR-01\output.txt
+  Leftover fuel: 595.1 kg
+  Estimated range: 731.7 NM
+
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  Leftover fuel: 595.1 kg
+  Estimated range: 726.8 NM
+  OK range: 645.4 NM
+
+*****
+
+***** DOCS\EVIDENCE\TR-01\output.txt
+  Leftover fuel: 1199.5 kg
+  Estimated range: 974.9 NM
+
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  Leftover fuel: 1199.5 kg
+  Estimated range: 964.6 NM
+  OK range: 879.3 NM
+
+*****
+
+***** DOCS\EVIDENCE\TR-01\output.txt
+  Leftover fuel: 707.1 kg
+  Estimated range: 1430.8 NM
+
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  Leftover fuel: 707.1 kg
+  Estimated range: 1425.0 NM
+  OK range: 1343.6 NM
+
+*****
+
+***** DOCS\EVIDENCE\TR-01\output.txt
+  Leftover fuel: 171.3 kg
+  Estimated range: 1273.5 NM
+
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  Leftover fuel: 171.3 kg
+  Estimated range: 1271.9 NM
+  OK range: 1178.6 NM
+
+*****
+
+***** DOCS\EVIDENCE\TR-01\output.txt
+  Leftover fuel: 188.6 kg
+  Estimated range: 733.8 NM
+
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  Leftover fuel: 188.6 kg
+  Estimated range: 732.1 NM
+  OK range: 646.8 NM
+
+*****
+
+***** DOCS\EVIDENCE\TR-01\output.txt
+  Leftover fuel: -497.8 kg
+  Estimated range: 1178.4 NM
+
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  Leftover fuel: -497.8 kg
+  Estimated range: 1183.2 NM
+  OK range: 1085.9 NM
+
+*****
+
+***** DOCS\EVIDENCE\TR-01\output.txt
+  Leftover fuel: 381.5 kg
+  Estimated range: 1022.0 NM
+
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  Leftover fuel: 381.5 kg
+  Estimated range: 1019.0 NM
+  OK range: 941.6 NM
+
+*****
+
+***** DOCS\EVIDENCE\TR-01\output.txt
+  Leftover fuel: -496.0 kg
+  Estimated range: 817.0 NM
+
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  Leftover fuel: -496.0 kg
+  Estimated range: 821.4 NM
+  OK range: 732.1 NM
+
+*****
+
+***** DOCS\EVIDENCE\TR-01\output.txt
+  Leftover fuel: 444.0 kg
+  Estimated range: 843.3 NM
+
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  Leftover fuel: 444.0 kg
+  Estimated range: 839.2 NM
+  OK range: 749.9 NM
+
+*****
+
+***** DOCS\EVIDENCE\TR-01\output.txt
+  Leftover fuel: -431.2 kg
+  Estimated range: 1176.3 NM
+
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  Leftover fuel: -431.2 kg
+  Estimated range: 1179.8 NM
+  OK range: 1098.4 NM
+
+*****
+
+***** DOCS\EVIDENCE\TR-01\output.txt
+  Leftover fuel: -140.0 kg
+  Estimated range: 1373.8 NM
+
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  Leftover fuel: -140.0 kg
+  Estimated range: 1374.9 NM
+  OK range: 1285.7 NM
+
+*****
+
+***** DOCS\EVIDENCE\TR-01\output.txt
+  Leftover fuel: 344.6 kg
+  Estimated range: 627.5 NM
+
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  Leftover fuel: 344.6 kg
+  Estimated range: 627.4 NM
+  OK range: 529.5 NM
+
+*****
+
+***** DOCS\EVIDENCE\TR-01\output.txt
+  Leftover fuel: 670.6 kg
+  Estimated range: 1111.3 NM
+
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  Leftover fuel: 670.6 kg
+  Estimated range: 1105.0 NM
+  OK range: 1011.8 NM
+
+*****
+
+***** DOCS\EVIDENCE\TR-01\output.txt
+  Leftover fuel: 264.0 kg
+  Estimated range: 1009.5 NM
+
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  Leftover fuel: 264.0 kg
+  Estimated range: 1007.1 NM
+  OK range: 917.8 NM
+
+*****
+
+***** DOCS\EVIDENCE\TR-01\output.txt
+  Leftover fuel: 253.3 kg
+  Estimated range: 1447.5 NM
+
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  Leftover fuel: 253.3 kg
+  Estimated range: 1445.2 NM
+  OK range: 1355.9 NM
+
+*****
+
+***** DOCS\EVIDENCE\TR-01\output.txt
+  Leftover fuel: -423.5 kg
+  Estimated range: 1134.1 NM
+
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  Leftover fuel: -423.5 kg
+  Estimated range: 1137.7 NM
+  OK range: 1052.4 NM
+
+*****
+
+***** DOCS\EVIDENCE\TR-01\output.txt
+***** DOCS\EVIDENCE\TR-02\OUTPUT.TXT
+  OK range: 522.4 NM
+*****
+

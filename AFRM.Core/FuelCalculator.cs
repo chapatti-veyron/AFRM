@@ -11,7 +11,101 @@ namespace AFRM.Core
             decimal groundSpeed =
                 aircraft.SpeedKt + flight.WindKt;
 
-            decimal tripHours = flight.DistanceNm / groundSpeed;
+            FuelResult result = FuelForDistance(flight, aircraft, flight.DistanceNm);
+
+            result.LeftoverFuelKg =
+                flight.FuelLoadedKg - result.RequiredFuelKg;
+
+            decimal bufferKg =
+                aircraft.WaitingFuelKgph
+                * aircraft.WarningMins / 60;
+
+            result.Status =
+                StatusRules.GetStatus(result.LeftoverFuelKg, bufferKg);
+
+            decimal upperBound = flight.FuelLoadedKg / aircraft.FuelKgph * groundSpeed;
+
+            result.EstimatedRangeNm = FindRange(
+                distance => FuelForDistance(flight, aircraft, distance).RequiredFuelKg,
+                flight.FuelLoadedKg, upperBound);
+
+            result.OkRangeNm = FindRange(distance => FuelForDistance(flight, aircraft, distance).RequiredFuelKg,
+                flight.FuelLoadedKg - bufferKg, upperBound);
+
+            return result;
+        }
+
+        public static decimal FindRange(Func<decimal, decimal> requiredFuel, decimal fuelAvailable, decimal upperBound)
+        {
+            const decimal rangeTolerance = 0.01m;
+            const int maxSteps = 100;
+
+            if (upperBound < 0)
+            {
+                throw new ArgumentException("Range upper bound cannot be negative.");
+            }
+
+            decimal low = 0;
+            decimal high = upperBound;
+            decimal lowFuel = requiredFuel(low);
+
+            if (lowFuel > fuelAvailable)
+            {
+                return 0;
+            }
+
+            decimal highFuel = requiredFuel(high);
+
+            if (highFuel < lowFuel)
+            {
+                throw new InvalidOperationException("Required fuel fell as distance increased.");
+            }
+
+            if (highFuel <= fuelAvailable)
+            {
+                return high;
+            }
+
+            int steps = 0;
+
+            while (high - low > rangeTolerance)
+            {
+                if (steps >= maxSteps)
+                {
+                    throw new InvalidOperationException("Range search exceeded 100 steps.");
+                }
+
+                decimal middle = low + (high - low) / 2;
+                decimal middleFuel = requiredFuel(middle);
+
+                if (middleFuel < lowFuel || middleFuel > highFuel)
+                {
+                    throw new InvalidOperationException("Required fuel fell as distance increased.");
+                }
+
+                if (middleFuel <= fuelAvailable)
+                {
+                    low = middle;
+                    lowFuel = middleFuel;
+                }
+                else
+                {
+                    high = middle;
+                    highFuel = middleFuel;
+                }
+
+                steps++;
+            }
+
+            return low;
+        }
+
+        private static FuelResult FuelForDistance(Flight flight, AircraftConfig aircraft, decimal distanceNm)
+        {
+            decimal groundSpeed =
+                aircraft.SpeedKt + flight.WindKt;
+
+            decimal tripHours = distanceNm / groundSpeed;
 
             FuelResult result = new FuelResult();
 
@@ -50,27 +144,6 @@ namespace AFRM.Core
                 + result.BackupFuelKg
                 + result.ReserveFuelKg
                 + result.ExtraFuelKg;
-
-            result.LeftoverFuelKg =
-                flight.FuelLoadedKg - result.RequiredFuelKg;
-
-            decimal bufferKg =
-                aircraft.WaitingFuelKgph
-                * aircraft.WarningMins / 60;
-
-            result.Status =
-                StatusRules.GetStatus(result.LeftoverFuelKg, bufferKg);
-
-            decimal fixedAllowances =
-                result.RequiredFuelKg - result.TripFuelKg;
-
-            decimal fuelForRange =
-                Math.Max(0, flight.FuelLoadedKg - fixedAllowances);
-
-            decimal hoursForRange =
-                fuelForRange / aircraft.FuelKgph;
-
-            result.EstimatedRangeNm = hoursForRange * groundSpeed;
 
             return result;
         }
