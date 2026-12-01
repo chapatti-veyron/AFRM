@@ -64,6 +64,8 @@ The test plan in `docs/AFRM_test_plan.md` covers automated calculator tests and 
 GitHub Actions is configured to restore, build and test pull requests targeting main, and pushes to main. Merges are blocked for PRs failing the check
 
 The recorded runtimes are stored in TR-01 and TR-02 (`docs/evidence/`)
+
+The CR-01 assessment is in (`docs/CR-01.md`)
 ## Version history
 - v1.0.0: App baseline.
 - v1.1.0: CR-01 corrects estimated range, adds OK range and rounds both displayed ranges down to 0.1 NM.
